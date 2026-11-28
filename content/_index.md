@@ -37,9 +37,11 @@ sections:
       title: '📚 My Research'
       subtitle: ''
       text: |-
-        I've spent time at my home, undergraduate institution (NC State) researching privacy-preserving machine learning. In particular, I applied the neural tangent kernel, typically an analysis tool for neural networks, as an optimization method for decentralized federated setting. I am now working on differential privacy.
+        I'm now a PhD student at Duke in the Duke NLP lab, where I'm interested in AI/human attribution, black-box model evaluation, and interpretability.
 
-        I have also been fortunate to work at MIT as a research intern with the CLEAR Lab. Specifically, I am working on improving the ability of LLMs to ask informative questions to elicit user preferences.
+        During my undergrad at NC State, I researched privacy-preserving machine learning. In particular, I applied the neural tangent kernel, typically an analysis tool for neural networks, as an optimization method for the decentralized federated setting, which led to a first-author paper at ICML 2025. I also worked with the NextG lab on a NASA SBIR project building a [lunar digital twin](project/lunar-digital-twin/), a network-level simulator of lunar communication.
+
+        I have also been fortunate to work at MIT as a research intern with the CLEAR Lab, where I worked on improving the ability of LLMs to ask informative questions to elicit user preferences.
           
         Please reach out to collaborate or if you would like to chat! 😄
     design:

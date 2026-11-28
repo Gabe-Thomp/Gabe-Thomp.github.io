@@ -9,10 +9,6 @@ title: Gabe Thompson
 first_name: Gabriel
 last_name: Thompson
 
-# Status emoji
-status:
-  icon: ⛰️
-
 # Is this the primary user of the site?
 superuser: true
 
@@ -20,18 +16,18 @@ superuser: true
 highlight_name: true
 
 # Role/position/tagline
-role: Undergraduate Student
+role: PhD Student in Computer Science
 
 # Organizations/Affiliations to display in Biography blox
 organizations:
-  - name: NC State University
-    url: https://www.ncsu.edu/
+  - name: Duke University
+    url: https://www.duke.edu/
 
 # Social network links
 # Need to use another icon? Simply download the SVG icon to your `assets/media/icons/` folder.
 profiles:
   - icon: at-symbol
-    url: 'mailto:gathomp3@ncsu.edu'
+    url: 'mailto:gat23@duke.edu'
     label: E-mail Me
   # # - icon: brands/x
   # #   url: https://twitter.com/GetResearchDev
@@ -52,12 +48,21 @@ interests:
 - AI4Science
 
 education:
+  - area: PhD, Computer Science
+    institution: Duke University
+    date_start: 2026-08-01
+    date_end: ""
+    summary: |
+      Advised by Dr. Bhuwan Dhingra and Dr. Monica Agrawal.
+
+      - Currently working in the Duke NLP lab.
+      - Research interests: AI/human attribution, black-box model evaluation, and interpretability.
   - area: B.S. Physics & B.S. Electrical Engineering 
     institution: North Carolina State University
     date_start: 2022-08-01
     date_end: 2026-05-01
     summary: |
-      GPA: 4.0/4.0
+      GPA: 4.0/4.0. Graduated 1st in a class of ~10,000 students.
 
       - Worked in federated learning during my undergrad, specifically on applying the Neural Tangent Kernel to combat data heterogeneity. Culminated in a first author paper at ICML 2025. Supervised by [Prof Chau-Wai Wong](https://ncsu-wong.org/).
       - Learned a good deal of mathematics through my physics degree & other courses that I found interesting such as *numerical analysis* and *linear transformation and matrix theory (extra linear algebra)*.
@@ -67,14 +72,22 @@ education:
     #   url: 'https://example.com'
 
 work:
+  - position: AI Model Engineering Intern
+    company_name: Lenovo
+    company_url: 'https://www.lenovo.com/'
+    date_start: 2026-01-01
+    date_end: 2026-05-31
+    summary: |2-
+      - Worked on the retrieval portion of the memory system for Lenovo Qira.
+      - Conducted the first-pass system prompt optimization for Lenovo Qira.
   - position: MIT Research Intern
     company_name: Massachusetts Institute of Technology
     company_url: 'https://oge.mit.edu/msrp/'
     date_start: 2025-06-09
-    date_end: ""
+    date_end: 2026-02-28
     summary: |2-
-      - Fine-tuning language models to improve Bayesian reasoning capabilities in the context of preference elicitation.
-      - Working in the Collaborative Learning and Autonomy Research (CLEAR) lab, MIT CSAIL, supervised by Dr. Andreea Bobu.
+      - Fine-tuned language models to improve Bayesian reasoning capabilities in the context of preference elicitation.
+      - Worked in the Collaborative Learning and Autonomy Research (CLEAR) lab, MIT CSAIL, supervised by Dr. Andreea Bobu.
   - position: Deep Learning Undergraduate Researcher
     company_name: North Carolina State University
     company_url: 'https://assistcenter.org/'
@@ -177,13 +190,21 @@ work:
 #   Only `title`, `awarder`, and `date` are required.
 #   Begin multi-line `summary` with YAML's `|` or `|2-` multi-line prefix and indent 2 spaces below.
 awards:
+  - title: NSF Graduate Research Fellowship (GRFP)
+    url: https://www.nsfgrfp.org/
+    awarder: National Science Foundation
+    summary: |
+        Awarded the NSF Graduate Research Fellowship, which supports outstanding graduate students pursuing research-based degrees in science and engineering.
+  - title: Phi Beta Kappa
+    url: https://www.pbk.org/
+    awarder: Phi Beta Kappa Society
   - title: Caldwell Fellows Scholar
     url: https://caldwellfellows.ncsu.edu/
     date: '2023-08-01'
     awarder: North Carolina State University
     # icon: coursera
     summary: |
-        The main principle that underlies the Caldwell Fellows Is Servant-Leadership. Selected among 30 students in my class at NC State, the program is focused on developing the next generation of creative and conscientious leaders.The main principle that underlies the Caldwell Fellows Is Servant-Leadership. Selected among 30 students in my class at NC State, the program is focused on developing the next generation of creative and conscientious leaders.
+        The main principle that underlies the Caldwell Fellows is servant-leadership. Selected among 30 students in my class at NC State, the program is focused on developing the next generation of creative and conscientious leaders.
   - title: Frederik J. Tischer EE Scholarship
     date: '2024-08-01'
     awarder: North Carolina State University
@@ -216,8 +237,8 @@ awards:
 
 ## About Me
 
-I'm currently an undergraduate student at NC State pursuing dual degrees in physics and electrical engineering. I am generally interested in (1) purposeful and intelligent design of AI models, and (2) what we can learn about intelligence by studying these models. I believe we're living through a unique moment in history when we can study intelligence by studying these neural networks, which are more amenable to scientific inquiry than biological brains. 
+I'm a PhD student in Computer Science at Duke University, where I work in the Duke NLP lab advised by Dr. Bhuwan Dhingra and Dr. Monica Agrawal. My PhD is supported by the **NSF Graduate Research Fellowship (GRFP)**. Before Duke, I graduated from NC State with dual degrees in physics and electrical engineering. I am generally interested in (1) purposeful and intelligent design of AI models, and (2) what we can learn about intelligence by studying these models. I believe we're living through a unique moment in history when we can study intelligence by studying these neural networks, which are more amenable to scientific inquiry than biological brains. 
 
 I'm particularly drawn to interpretability research, specifically applied to large-scale deep learning models. I believe this understanding will be crucial for building more robust, safe, and trustworthy AI systems, as well as paving the way for future improvements in the models themselves. AI applications that I am most excited for are multimodal understanding and AI4Science.
 
-Apart from work, I love exercise, playing music, and serving in the community. I ran my first marathon at a 3:28 time. At NC State, I lead our chapter of [Musical Empowerment](https://musical-empowerment.org/), which provides free music lessons to some amazing kids in the Raleigh-Durham area.
+Apart from work, I love exercise, playing music, and serving in the community. I ran my first marathon at a 3:28 time. At NC State, I led our chapter of [Musical Empowerment](https://musical-empowerment.org/), which provides free music lessons to some amazing kids in the Raleigh-Durham area.
