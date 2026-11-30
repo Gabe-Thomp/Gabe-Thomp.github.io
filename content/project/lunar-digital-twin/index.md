@@ -9,3 +9,7 @@ As part of a team of undergraduates working with the NextG lab at NC State, I co
 
 - Built an interactive, network-level simulator of lunar communication using [ns-3](https://www.nsnam.org/).
 - Presented our work at NASA Langley Research Center.
+
+## Design Day Presentation
+
+{{< pdf src="design-day-presentation.pdf" title="Lunar Digital Twin – Design Day Presentation" >}}
