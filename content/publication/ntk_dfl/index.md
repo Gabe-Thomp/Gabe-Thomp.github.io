@@ -83,7 +83,7 @@ slides: "content/slides/ntk_slides.pdf"
 
 ## Non-technical Overview
 
-*I find that much of academic writing is overly jargon-heavy and intimidating. Here I give a short description of the paper in a more accessible tone.*
+*I find that academic writing can be intimidating, especially when starting research. Below, I try to give a short description of the paper in a more accessible tone.*
 
 **A short overview**
 
