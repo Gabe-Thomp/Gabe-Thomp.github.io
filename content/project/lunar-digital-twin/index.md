@@ -12,4 +12,4 @@ As part of a team of undergraduates working with the NextG lab at NC State, I co
 
 ## Design Day Presentation
 
-{{< pdf src="design-day-presentation.pdf" title="Lunar Digital Twin – Design Day Presentation" >}}
+{{< gslides src="https://docs.google.com/presentation/d/e/2PACX-1vTN7U-NT2dr68vkB7Q99yvCwTwWgRUrCC8t5BKbBXaWGNTGIJdluAXHouDY8qS-HBjk6U5Dtes48Fa0/pubembed?start=false&loop=false&delayms=10000" title="Lunar Digital Twin – Design Day Presentation" >}}
