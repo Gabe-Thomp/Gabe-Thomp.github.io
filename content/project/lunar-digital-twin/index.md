@@ -1,7 +1,7 @@
 ---
 title: NASA SBIR Lunar Digital Twin
 summary: A network-level lunar communication simulator; project supported by NASA SBIR.
-date: 2025-01-01
+date: 2026-05-01
 # Add a featured.png / featured.jpg to this folder to give the project a thumbnail.
 ---
 
