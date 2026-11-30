@@ -45,7 +45,6 @@ featured: true
 # - name: Custom Link
 #   url: http://example.org
 
-url_pdf: 'https://arxiv.org/pdf/2410.01922'
 url_code: 'https://github.com/Gabe-Thomp/ntk-dfl'
 url_dataset: ''
 url_poster: 'https://drive.google.com/file/d/1oPF6owFgdtjGVRBc_MGAqBtN-E-nTLd6/preview'
