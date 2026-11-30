@@ -1,6 +1,6 @@
 ---
 title: NASA SBIR Lunar Digital Twin
-summary: An interactive, network-level simulator of lunar communication built with ns-3, developed with the NextG lab at NC State for a NASA SBIR Phase I project.
+summary: A network-level lunar communication simulator; project supported by NASA SBIR.
 date: 2025-01-01
 # Add a featured.png / featured.jpg to this folder to give the project a thumbnail.
 ---
