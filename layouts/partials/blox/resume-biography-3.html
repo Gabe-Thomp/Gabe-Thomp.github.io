@@ -46,7 +46,7 @@
       {{/* Render at 3x for sharp display on HiDPI screens */}}
       {{ $avatar_image := $avatar.Fill "450x450 Center q90" }}
       <img class="avatar rounded-full bg-white dark:bg-gray-800 p-1" src="{{ $avatar_image.RelPermalink }}" alt="{{$person_page.Title}}"
-           width="150" height="150">
+           width="150" height="150" style="width:150px;height:150px">
       {{with $person.status.icon}}<span class="avatar-emoji">{{.|emojify}}</span>{{end}}
     </div>
     {{ end }}
